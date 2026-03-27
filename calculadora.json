@@ -1,0 +1,667 @@
+[
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:31:23",
+    "file": "calculadora.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:31:45",
+    "file": "calculadora.js",
+    "line": 2,
+    "column": 9
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:33:17",
+    "file": "calculadora.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:33:30",
+    "file": "calculadora.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:35:05",
+    "file": "calculadora.js",
+    "line": 12,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:35:19",
+    "file": "calculadora.js",
+    "line": 13,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:36:30",
+    "file": "calculadora.js",
+    "line": 18,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:36:44",
+    "file": "calculadora.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:37:05",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:37:05",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:37:05",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 18
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:37:05",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:37:05",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:37:05",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 18
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:37:05",
+    "file": "calculadora.js",
+    "line": 24,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:40:56",
+    "file": "calculadora.js",
+    "line": 21,
+    "column": 4
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:41:02",
+    "file": "calculadora.js",
+    "line": 15,
+    "column": 5
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:41:07",
+    "file": "calculadora.js",
+    "line": 9,
+    "column": 5
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:41:13",
+    "file": "calculadora.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:42:25",
+    "file": "calculadora.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:42:25",
+    "file": "calculadora.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 4,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 4,
+    "column": 18
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 5,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 5,
+    "column": 18
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 8,
+    "column": 5
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 10,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 10,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 10,
+    "column": 18
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 11,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 11,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 11,
+    "column": 18
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 12,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 13,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:42:26",
+    "file": "calculadora.js",
+    "line": 14,
+    "column": 5
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:42:27",
+    "file": "calculadora.js",
+    "line": 16,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:42:27",
+    "file": "calculadora.js",
+    "line": 16,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:27",
+    "file": "calculadora.js",
+    "line": 16,
+    "column": 18
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:42:27",
+    "file": "calculadora.js",
+    "line": 17,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:42:27",
+    "file": "calculadora.js",
+    "line": 17,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:27",
+    "file": "calculadora.js",
+    "line": 17,
+    "column": 18
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:42:27",
+    "file": "calculadora.js",
+    "line": 18,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:42:27",
+    "file": "calculadora.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:42:28",
+    "file": "calculadora.js",
+    "line": 20,
+    "column": 5
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:42:28",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:42:28",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:28",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 18
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:42:28",
+    "file": "calculadora.js",
+    "line": 23,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:42:28",
+    "file": "calculadora.js",
+    "line": 23,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:28",
+    "file": "calculadora.js",
+    "line": 23,
+    "column": 18
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:42:28",
+    "file": "calculadora.js",
+    "line": 24,
+    "column": 1
+  },
+  {
+    "keyword": "switch",
+    "timestamp": "2026-03-25 21:42:42",
+    "file": "calculadora.js",
+    "line": 26,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:49:10",
+    "file": "calculadora.js",
+    "line": 16,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:49:39",
+    "file": "calculadora.js",
+    "line": 16,
+    "column": 28
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:50:34",
+    "file": "calculadora.js",
+    "line": 18,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:51:24",
+    "file": "calculadora.js",
+    "line": 18,
+    "column": 32
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:51:29",
+    "file": "calculadora.js",
+    "line": 19,
+    "column": 9
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:51:54",
+    "file": "calculadora.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:52:09",
+    "file": "calculadora.js",
+    "line": 20,
+    "column": 36
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:52:26",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:53:07",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 41
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:53:19",
+    "file": "calculadora.js",
+    "line": 24,
+    "column": 9
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 22:05:20",
+    "file": "calculadora.js",
+    "line": 28,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:05:48",
+    "file": "calculadora.js",
+    "line": 29,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-25 22:05:51",
+    "file": "calculadora.js",
+    "line": 29,
+    "column": 13
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:06:20",
+    "file": "calculadora.js",
+    "line": 30,
+    "column": 2
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 28,
+    "column": 9
+  },
+  {
+    "keyword": "toFixed",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 29,
+    "column": 15
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 29,
+    "column": 27
+  },
+  {
+    "keyword": "case",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 27,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 26,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 27,
+    "column": 21
+  },
+  {
+    "keyword": "case",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 25,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 24,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:06:21",
+    "file": "calculadora.js",
+    "line": 25,
+    "column": 17
+  },
+  {
+    "keyword": "case",
+    "timestamp": "2026-03-25 22:06:22",
+    "file": "calculadora.js",
+    "line": 23,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:06:22",
+    "file": "calculadora.js",
+    "line": 22,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:06:22",
+    "file": "calculadora.js",
+    "line": 23,
+    "column": 14
+  },
+  {
+    "keyword": "case",
+    "timestamp": "2026-03-25 22:06:22",
+    "file": "calculadora.js",
+    "line": 21,
+    "column": 17
+  },
+  {
+    "keyword": "switch",
+    "timestamp": "2026-03-25 22:06:22",
+    "file": "calculadora.js",
+    "line": 20,
+    "column": 13
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 22:08:11",
+    "file": "calculadora.js",
+    "line": 13,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 22:08:11",
+    "file": "calculadora.js",
+    "line": 13,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 22:08:11",
+    "file": "calculadora.js",
+    "line": 13,
+    "column": 18
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 22:08:11",
+    "file": "calculadora.js",
+    "line": 13,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 22:08:11",
+    "file": "calculadora.js",
+    "line": 13,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 22:08:11",
+    "file": "calculadora.js",
+    "line": 13,
+    "column": 18
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:08:11",
+    "file": "calculadora.js",
+    "line": 15,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 22:09:29",
+    "file": "calculadora.js",
+    "line": 29,
+    "column": 2
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 22:11:24",
+    "file": "calculadora.js",
+    "line": 15,
+    "column": 5
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 22:11:24",
+    "file": "calculadora.js",
+    "line": 15,
+    "column": 13
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 22:11:24",
+    "file": "calculadora.js",
+    "line": 15,
+    "column": 22
+  }
+]

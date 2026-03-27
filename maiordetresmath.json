@@ -1,0 +1,16 @@
+[
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-19 22:14:26",
+    "file": "maiordetresmath.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "max",
+    "timestamp": "2026-03-19 22:15:09",
+    "file": "maiordetresmath.js",
+    "line": 2,
+    "column": 12
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 20:32:22",
+    "file": "algoritmo07.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-03 20:32:43",
+    "file": "algoritmo07.js",
+    "line": 4,
+    "column": 2
+  }
+]

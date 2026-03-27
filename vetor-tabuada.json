@@ -1,0 +1,93 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-13 19:33:32",
+    "file": "vetor-tabuada.js",
+    "line": 2,
+    "column": 15
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-13 19:35:00",
+    "file": "vetor-tabuada.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-13 19:36:11",
+    "file": "vetor-tabuada.js",
+    "line": 9,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-13 19:43:21",
+    "file": "vetor-tabuada.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-13 19:43:21",
+    "file": "vetor-tabuada.js",
+    "line": 8,
+    "column": 5
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-13 19:55:04",
+    "file": "vetor-tabuada.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-13 19:57:38",
+    "file": "vetor-tabuada.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-13 19:59:10",
+    "file": "vetor-tabuada.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-13 19:59:10",
+    "file": "vetor-tabuada.js",
+    "line": 1,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-13 19:59:10",
+    "file": "vetor-tabuada.js",
+    "line": 1,
+    "column": 18
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-13 19:59:24",
+    "file": "vetor-tabuada.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-13 19:59:24",
+    "file": "vetor-tabuada.js",
+    "line": 3,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-13 19:59:24",
+    "file": "vetor-tabuada.js",
+    "line": 3,
+    "column": 18
+  }
+]

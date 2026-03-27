@@ -1,0 +1,772 @@
+[
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 25
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 15,
+    "column": 1
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "Array",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 23
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "Array",
+    "timestamp": "2026-03-25 19:52:49",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 23
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 3,
+    "column": 26
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 3,
+    "column": 26
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 12,
+    "column": 25
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 12,
+    "column": 25
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 28,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 31,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 31,
+    "column": 9
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 31,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 19:54:07",
+    "file": "inserto02.js",
+    "line": 31,
+    "column": 9
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 17
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 8,
+    "column": 9
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 18,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 9
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 19:55:34",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 9
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 17
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "do",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 45
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 19:56:54",
+    "file": "inserto02.js",
+    "line": 8,
+    "column": 9
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 17
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 8,
+    "column": 9
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 18,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 9
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 9
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 3,
+    "column": 26
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 3,
+    "column": 26
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 12,
+    "column": 25
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 12,
+    "column": 25
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 28,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 31,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 20:08:54",
+    "file": "inserto02.js",
+    "line": 31,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:08:56",
+    "file": "inserto02.js",
+    "line": 37,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:08:56",
+    "file": "inserto02.js",
+    "line": 37,
+    "column": 9
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:08:56",
+    "file": "inserto02.js",
+    "line": 31,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:08:56",
+    "file": "inserto02.js",
+    "line": 31,
+    "column": 9
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 25
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 15,
+    "column": 1
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "Array",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 23
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "Array",
+    "timestamp": "2026-03-25 20:08:57",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 23
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 25
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 15,
+    "column": 1
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 19,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "Array",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 23
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "Array",
+    "timestamp": "2026-03-25 20:09:01",
+    "file": "inserto02.js",
+    "line": 20,
+    "column": 23
+  }
+]

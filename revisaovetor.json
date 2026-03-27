@@ -1,0 +1,58 @@
+[
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-26 19:40:13",
+    "file": "revisaovetor.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-26 19:42:15",
+    "file": "revisaovetor.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:45:11",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 19:45:11",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 19:45:11",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 24
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-26 19:45:32",
+    "file": "revisaovetor.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-26 19:51:18",
+    "file": "revisaovetor.js",
+    "line": 7,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 19:54:14",
+    "file": "revisaovetor.js",
+    "line": 6,
+    "column": 1
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:14:22",
+    "file": "vetor_jogos.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:17:50",
+    "file": "vetor_jogos.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 20:19:42",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 2
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 20:21:02",
+    "file": "vetor_jogos.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:22:21",
+    "file": "vetor_jogos.js",
+    "line": 10,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 20:22:21",
+    "file": "vetor_jogos.js",
+    "line": 10,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 20:22:21",
+    "file": "vetor_jogos.js",
+    "line": 9,
+    "column": 2
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 20:22:23",
+    "file": "vetor_jogos.js",
+    "line": 7,
+    "column": 2
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 20:22:43",
+    "file": "vetor_jogos.js",
+    "line": 10,
+    "column": 5
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 20:31:24",
+    "file": "vetor_jogos.js",
+    "line": 3,
+    "column": 20
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-12 20:31:24",
+    "file": "vetor_jogos.js",
+    "line": 3,
+    "column": 29
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-12 20:31:28",
+    "file": "vetor_jogos.js",
+    "line": 4,
+    "column": 2
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 20:32:07",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 20:38:46",
+    "file": "vetor_jogos.js",
+    "line": 8,
+    "column": 9
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:38:46",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 20:38:46",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 9
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 20:38:53",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-12 20:39:52",
+    "file": "vetor_jogos.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:42:13",
+    "file": "vetor_jogos.js",
+    "line": 7,
+    "column": 1
+  }
+]

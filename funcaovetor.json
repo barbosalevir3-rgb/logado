@@ -1,0 +1,233 @@
+[
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 22:15:32",
+    "file": "funcaovetor.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 22:15:46",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 22:16:17",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 26
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-25 22:21:45",
+    "file": "funcaovetor.js",
+    "line": 3,
+    "column": 37
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 22:23:08",
+    "file": "funcaovetor.js",
+    "line": 7,
+    "column": 28
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:24:30",
+    "file": "funcaovetor.js",
+    "line": 11,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 24
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 3,
+    "column": 7
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 3,
+    "column": 17
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 3,
+    "column": 26
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 24
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:27:15",
+    "file": "funcaovetor.js",
+    "line": 11,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:11:27",
+    "file": "funcaovetor.js",
+    "line": 7,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-26 20:19:19",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 24
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-26 20:21:06",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-26 20:25:36",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-26 20:26:44",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 5
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-26 20:28:27",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-26 20:28:28",
+    "file": "funcaovetor.js",
+    "line": 10,
+    "column": 28
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-26 20:28:28",
+    "file": "funcaovetor.js",
+    "line": 4,
+    "column": 28
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:31:26",
+    "file": "funcaovetor.js",
+    "line": 5,
+    "column": 2
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:31:26",
+    "file": "funcaovetor.js",
+    "line": 5,
+    "column": 6
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-26 20:31:26",
+    "file": "funcaovetor.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-26 20:32:10",
+    "file": "funcaovetor.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:32:10",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:32:10",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 9
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-26 20:35:54",
+    "file": "funcaovetor.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-26 20:46:52",
+    "file": "funcaovetor.js",
+    "line": 10,
+    "column": 9
+  }
+]

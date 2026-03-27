@@ -1,0 +1,58 @@
+[
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 22:09:23",
+    "file": "jogos2.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:10:16",
+    "file": "jogos2.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 22:11:14",
+    "file": "jogos2.js",
+    "line": 9,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:11:49",
+    "file": "jogos2.js",
+    "line": 12,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-06 22:12:26",
+    "file": "jogos2.js",
+    "line": 14,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:13:14",
+    "file": "jogos2.js",
+    "line": 14,
+    "column": 2
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 22:13:14",
+    "file": "jogos2.js",
+    "line": 11,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-06 22:13:15",
+    "file": "jogos2.js",
+    "line": 10,
+    "column": 1
+  }
+]

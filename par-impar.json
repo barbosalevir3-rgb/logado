@@ -1,0 +1,58 @@
+[
+  {
+    "keyword": "if",
+    "timestamp": "2026-02-26 22:08:40",
+    "file": "par-impar.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-02-26 22:11:00",
+    "file": "par-impar.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-02-26 22:11:46",
+    "file": "par-impar.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 22:12:47",
+    "file": "par-impar.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-02-26 22:15:23",
+    "file": "par-impar.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-26 22:24:30",
+    "file": "par-impar.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-02-26 22:25:19",
+    "file": "par-impar.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 22:26:28",
+    "file": "par-impar.js",
+    "line": 9,
+    "column": 9
+  }
+]
